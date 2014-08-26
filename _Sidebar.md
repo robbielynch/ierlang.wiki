@@ -5,4 +5,5 @@
 * [Architectural Overview](https://github.com/robbielynch/ierlang/wiki/Architectural-Overview)
  * [Messaging in IPython/IErlang](https://github.com/robbielynch/ierlang/wiki/Messaging-in-IPython)
  * [IErlang Code Structure](https://github.com/robbielynch/ierlang/wiki/IErlang-Code-Structure)
+* [TODO](https://github.com/robbielynch/ierlang/wiki/TODO)
 * [Acknowledgements](https://github.com/robbielynch/ierlang/wiki/Acknowledgements)
