@@ -1,0 +1,9 @@
+<img src="http://i.imgur.com/7rr6Tbr.jpg" />
+
+**Interactive Erlang (IErlang) is an Erlang language kernel for IPython. **
+
+Welcome to the IErlang wiki.
+
+```
+The wiki and the README contains a lot of information. Please read carefully.
+```
