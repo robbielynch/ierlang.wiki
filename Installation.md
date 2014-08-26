@@ -4,14 +4,14 @@ Note that IErlang has only been tested with ***IPython 2.0.0***
 **IErlang (for now) only works with OSX and Ubuntu that has IPython running on python 2.7.\*** 
 
 ###Steps
-1. <a href="#one">Install IPython</a> (preferably in a virtualenv)
-2. <a href="#two">Make ierlang-dev directory in $HOME directory</a>
-3. <a href="#three">Downlaod IErlang</a>
-4. <a href="#four">Install erlzmq2</a>
-5. <a href="#five">Add ERL_LIBS environment variable</a>
-6. <a href="#six">Edit IPython Unserializer</a>
-7. <a href="#seven">Edit IErlang startup script</a>
-8. <a href="#eight">Start IErlang</a>
+1. Install IPython (preferably in a virtualenv)
+2. Make ierlang-dev directory in $HOME directory
+3. Downlaod IErlang
+4. Install erlzmq2
+5. Add ERL_LIBS environment variable
+6. Edit IPython Unserializer
+7. Edit IErlang startup script
+8. Start IErlang
 
 <div id="one"></div>
 ###1. Install IPython (if not already installed)
