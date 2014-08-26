@@ -1,4 +1,3 @@
-#Possible Errors
 * If you see an error in the terminal referring to python code:
 `No such file or directory` and if you see `subprocess.py` a couple of lines above this:
   This means that `ierlang/src/start-ierl-notebook.sh` is not referring to the correct location of your escript.
